@@ -3,67 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
     <title>Inicio</title>
 </head>
 <body>
-    <header>
-        <p>
-            Receitas Regionais
-        </p>
-        <p>
-            página inicial
-        </p>
+    <header class="topo_inicio">
+        <div>
+            <p>
+                Receitas Regionais
+            </p>
+        </div>
+        <div>
+            <p>
+                página inicial
+            </p>
+        </div>
+        
     </header>
-    <main>
-        <section class="introducao">
+    <div class="introducao">
+        <div>
             <h1>
                 Abra o caderno de receitas
             </h1>
             <p>
                 Escolha uma das três, fichas do caderno da cozinha
             </p>
-        </section>
-        <img src="arquivos_img/logo.jpeg" alt=" o Ratatouille com algos talheres e verduras">
-    </main>
-    <section>
-        <h2>
+        </div>
+
+        <div class="img_principal">
+            <img src="arquivos_img/logo.jpeg" alt="um caderno de receitas aberto">
+        </div>    
+        
+        
+
+    </div>
+    
+    <main>
+        <h2 class="h_ficha">
             Fichas do caderno
         </h2>
+        
         <div class="cards">
-            <img src="" alt="">
-            <h3>
-                Tapioca com coco
-            </h3>
-            <p>
-                Uma receita fr frigideira com recheio de coco.
-            </p>
-            <button class="bt_card">Ver receita</button>            
-        </div>
-        <div class="cards">
-            <img src="arquivos_img/cuscuz.jpeg" alt="um cuscuz feito de milho com uma menta em sima">
-            <h3>
-                Cuscuz de milho
-            </h3>
-            <p>
-                Um cuscuz simples para o cofé
-            </p>
-            <button class="bt_card">Ver receita</button>            
-        </div>
-        <div class="cards">
-            <img src="arquivos_img/vitamina_banana.jpeg" alt="">
-            <h3>
-                Vitamina de banana
-                
 
-            </h3>
-            <p>
-                Uma bebida rápida e cremosa.
-            </p>
-            <button class="bt_card">Ver receita</button>            
+            <span class="fichas">Ficha 1</span>
+
+            <div class="conteudo_card">
+                <img src="arquivos_img/tapioca.jpeg" alt="uma tapioca com recheio de coco">
+
+                <div class="previa_receita">
+                    <h3>
+                        tapioca com coco
+                    </h3>
+                    <p>
+                        Uma receita de frigideira com recheio de coco.
+                    </p>
+                    <div class="bt">
+                        <button>Ver produto</button>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
+        <div class="cards">
+            
+            <span class="fichas">Ficha 2</span>
+
+            <div class="conteudo_card">
+                <img src="arquivos_img/cuscuz.jpeg" alt="uma cuscuz feito de milho">
+
+                <div class="previa_receita">
+                    <h3>
+                        Cuscuz de milho
+                    </h3>
+                    <p>
+                        Uma cuscuz simples para o café.
+                    </p>
+                    <div class="bt">
+                        <button>Ver produto</button>
+                    </div>
+                </div>
+            </div>
+        </div>   
+
+        <div class="cards">
+            
+            <span class="fichas">Ficha 3</span>
+
+            <div class="conteudo_card">
+                <img src="arquivos_img/vitamina.jpeg" alt="uma tapioca com recheio de coco">
+
+                <div class="previa_receita">
+                    <h3>
+                        vitamina de banana            
+                    </h3>
+                    <p>
+                        Uma bebida rápida e cremosa.
+                    </p>
+                    <div class="bt">
+                        <button>Ver produto</button>
+                    </div>
+                </div>
+            </div>
+        </div>    
+       
+
+                    
+    
 
 
-    </section>
+        
+    </main>
 </body>
 </html>
