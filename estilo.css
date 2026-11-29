@@ -1,0 +1,32 @@
+.topo_inicio {
+    display: flex;
+    justify-content: space-between;
+    background-color: orange;
+    border: 7px solid orange;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 20px;
+   
+}
+
+.topo_inicio p {
+    margin: 0;
+    color: white;
+    font-size: 20px;
+}
+
+.introducao {
+    display: flex;
+    justify-content: space-between;
+    background-color: #d2b48c;
+    padding: 20px;
+    margin: 10px;
+    
+    max-height: 200px;
+}
+.introducao img {
+    flex: 1;
+    width: 80%;
+    height: 100%;
+    padding: 0px;
+}
