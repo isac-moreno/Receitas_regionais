@@ -8,12 +8,12 @@
 </head>
 <body>
     <header class="topo_inicio">
-        <div>
+        <div class="receita">
             <p>
                 Receitas Regionais
             </p>
         </div>
-        <div>
+        <div class="infrm_pagina">
             <p>
                 página inicial
             </p>
@@ -21,16 +21,16 @@
         
     </header>
     <div class="introducao">
-        <div>
+        <div class="texto_intro">
             <h1>
                 Abra o caderno de receitas
             </h1>
             <p>
-                Escolha uma das três, fichas do caderno da cozinha
+                Escolha uma das três fichas do caderno da cozinha.
             </p>
         </div>
 
-        <div class="img_principal">
+        <div class="img">
             <img src="arquivos_img/logo.jpeg" alt="um caderno de receitas aberto">
         </div>    
         
@@ -45,11 +45,13 @@
         
         <div class="cards">
 
-            <span class="fichas">Ficha 1</span>
+            <span class="fichas">
+                <span>Ficha 1</span>
+            </span>
 
-            <div class="conteudo_card">
-                <img src="arquivos_img/tapioca.jpeg" alt="uma tapioca com recheio de coco">
-
+            
+            <img src="arquivos_img/tapioca.jpeg" alt="uma tapioca com recheio de coco">
+            <div class="quarda_intro">
                 <div class="previa_receita">
                     <h3>
                         tapioca com coco
@@ -57,21 +59,26 @@
                     <p>
                         Uma receita de frigideira com recheio de coco.
                     </p>
-                    <div class="bt">
-                        <button>Ver produto</button>
-                    </div>
+                </div>    
+                <div class="a_detalhe">
+                     <a href="detalhe.html?item=1">Ver detalhes</a>
                 </div>
+                
             </div>
+           
+            
 
         </div>
 
         <div class="cards">
             
-            <span class="fichas">Ficha 2</span>
+           <span class="fichas">
+                <span>Ficha 2</span>
+            </span>
 
-            <div class="conteudo_card">
-                <img src="arquivos_img/cuscuz.jpeg" alt="uma cuscuz feito de milho">
-
+           
+            <img src="arquivos_img/cuscuz.jpeg" alt="uma cuscuz feito de milho">
+            <div class="quarda_intro">
                 <div class="previa_receita">
                     <h3>
                         Cuscuz de milho
@@ -79,40 +86,49 @@
                     <p>
                         Uma cuscuz simples para o café.
                     </p>
-                    <div class="bt">
-                        <button>Ver produto</button>
-                    </div>
+                </div>    
+                <div class="a_detalhe">
+                    <a href="detalhe.html?item=2">Ver detalhes</a>
+
                 </div>
             </div>
+            
+                
+            
         </div>   
 
         <div class="cards">
             
-            <span class="fichas">Ficha 3</span>
-
-            <div class="conteudo_card">
-                <img src="arquivos_img/vitamina.jpeg" alt="uma tapioca com recheio de coco">
-
-                <div class="previa_receita">
+            
+            <span class="fichas">
+                <span>Ficha 3</span>
+            </span>
+            <img src="arquivos_img/vitamina.jpeg" alt="uma tapioca com recheio de coco">
+            <div class="quarda_intro">
+                 <div class="previa_receita">
                     <h3>
                         vitamina de banana            
                     </h3>
                     <p>
                         Uma bebida rápida e cremosa.
                     </p>
-                    <div class="bt">
-                        <button>Ver produto</button>
-                    </div>
+                </div>    
+                <div class="a_detalhe">
+                     <a href="detalhe.html?item=3">Ver detalhes</a>
                 </div>
             </div>
         </div>    
-       
-
-                    
-    
-
-
-        
+               
     </main>
+    <footer class="rodape_inicio">
+        <div class="receita">
+            <p>
+                Receitas Regionais
+            </p>
+        </div>
+        <div class="infrm_pagina">
+            Três itens para explorar
+        </div>
+    </footer>
 </body>
 </html>
